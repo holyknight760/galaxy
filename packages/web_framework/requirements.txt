@@ -4,7 +4,7 @@ galaxy-util
 galaxy-web-stack
 MarkupSafe
 paste
-pydantic<1.8
+pydantic<2.12
 requests
 Routes
 six
